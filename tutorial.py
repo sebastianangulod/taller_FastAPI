@@ -1,3 +1,3 @@
 #pip install fastapi uvicorn
-#uvicorn taller_fastapi:app --reload --host 0.0.0.0 --port 8000
+#uvicorn taller_fastapi:app --reload --port 8001
 #url generada + /docs
